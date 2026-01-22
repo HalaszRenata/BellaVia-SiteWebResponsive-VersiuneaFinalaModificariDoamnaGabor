@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BellaVia – Destinații</title>
+  <link rel="stylesheet" href="css/destinatii.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">BellaVia</div>
+    <!-- HAMBURGER -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav id="mobileMenu">
+      <a href="acasa.html">Acasă</a>
+      <a href="despre.html">Despre noi</a>
+      <a href="membri.html">Membri</a>
+      <a href="destinatii.html" class="active">Destinații</a>
+      <a href="oferte.html">Oferte speciale</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<section class="destinations">
+  <div class="container">
+    <div class="destinations-hero">
+      <img src="https://i.pinimg.com/1200x/0d/78/13/0d7813e85f20d06b1828c7e8fc25f394.jpg" alt="">
+      <div class="hero-label">O mulțime de destinații!</div>
+    </div>
+    <p class="destinations-intro">
+      Vizitează cele mai frumoase locuri din lume.<br>
+      Planifică și rezervă vacanța perfectă cu sfaturi de la experți,
+      inspirație și informații utile.
+    </p>
+    <div class="destinations-grid">
+      <div class="destination-card">
+        <img src="https://i.pinimg.com/1200x/f1/27/30/f127303aa27adf5fcc354e3f4889b083.jpg" alt="">
+        <div class="destination-info">
+          <h4>Disneyland Paris</h4>
+          <span>5 zile</span>
+          <small>Luni, 10 octombrie – Miercuri, 15 octombrie</small>
+        </div>
+        <a href="disneyland.html" class="destination-btn">Detalii</a>
+      </div>
+      <div class="destination-card">
+        <img src="https://i.pinimg.com/1200x/92/59/dc/9259dcb88c16fb5538cbc20aabdaf75c.jpg" alt="">
+        <div class="destination-info">
+          <h4>Laos</h4>
+          <span>4 zile</span>
+          <small>Joi, 16 octombrie – Duminică, 19 octombrie</small>
+        </div>
+        <a href="#" class="destination-btn">Detalii</a>
+      </div>
+      <div class="destination-card">
+        <img src="https://i.pinimg.com/736x/40/60/0b/40600b9746b22c80312e9868c70db272.jpg" alt="">
+        <div class="destination-info">
+          <h4>Madagascar</h4>
+          <span>7 zile</span>
+          <small>Luni, 3 noiembrie – Duminică, 9 noiembrie</small>
+        </div>
+        <a href="#" class="destination-btn">Detalii</a>
+      </div>
+      <div class="destination-card">
+        <img src="https://i.pinimg.com/1200x/00/45/55/004555a4355023d44bd48d78da119aad.jpg" alt="">
+        <div class="destination-info">
+          <h4>Las Vegas</h4>
+          <span>7 zile</span>
+          <small>Luni, 3 noiembrie – Duminică, 9 noiembrie</small>
+        </div>
+        <a href="#" class="destination-btn">Detalii</a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>BellaVia</span>
+    <div class="footer-icons">
+        <a href="https://www.tiktok.com" aria-label="TikTok">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://www.facebook.com" aria-label="Facebook">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com"aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="mailto:contact@bellavia.ro" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="tel:+40123456789" aria-label="Telefon">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="https://www.google.com/maps/dir//Strada+Lalelelor+12,+Bucure%C8%99ti+077160/@45.7906509,21.0505189,7.64z/data=!4m8!4m7!1m0!1m5!1m1!1s0x40b1fe92b073d3b3:0xcca9c1fbca55bb5c!2m2!1d26.1419654!2d44.410644?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA3MUgBUAM%3D" aria-label="Locație">
+          <i class="fa-solid fa-map-pin"></i>
+        </a>
+    </div>
+  </div>
+</footer>
+<script>
+function toggleMenu() {
+  document.getElementById("mobileMenu").classList.toggle("active");
+  document.querySelector(".hamburger").classList.toggle("active");
+}
+</script>
+</body>
+</html>

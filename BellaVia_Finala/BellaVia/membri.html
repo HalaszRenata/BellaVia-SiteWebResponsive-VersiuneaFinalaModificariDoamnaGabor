@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>BellaVia – Membri</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/membrii.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">BellaVia</div>
+    <!-- HAMBURGER-->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav id="nav">
+      <a href="acasa.html">Acasă</a>
+      <a href="despre.html">Despre noi</a>
+      <a href="membri.html" class="active">Membri</a>
+      <a href="destinatii.html">Destinații</a>
+      <a href="oferte.html">Oferte speciale</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<section class="members">
+  <div class="container members-container">
+    <img class="members-hero"
+         src="https://i.pinimg.com/736x/4e/19/82/4e1982ddc4dbc34b5843f7443f4fc676.jpg"
+         alt="Echipa BellaVia">
+    <h2 class="members-title">Împreună merge mai bine!</h2>
+    <!-- MEMBRU 1 -->
+    <div class="member-block">
+      <div class="member-photo">
+        <img src="https://i.pinimg.com/736x/8a/b4/8e/8ab48ee24a4e058c56ac63aa0d163273.jpg" alt="Ana Popescu">
+        <span>Ana Popescu</span>
+        <small>CEO</small>
+      </div>
+      <div class="member-text">
+        Lider vizionar, pasionată de inovație și oameni
+      </div>
+    </div>
+    <!-- MEMBRU 2 -->
+    <div class="member-block right">
+      <div class="member-text">
+        Expert în soluții digitale și tehnologie sigură
+      </div>
+      <div class="member-photo">
+        <img src="https://i.pinimg.com/1200x/8b/67/9a/8b679a8e85572fa52abe386fb703c7db.jpg" alt="Radu Petrescu">
+        <span>Radu Petrescu</span>
+        <small>Specialist IT</small>
+      </div>
+    </div>
+    <!-- MEMBRU 3 -->
+    <div class="member-block">
+      <div class="member-photo">
+        <img src="https://i.pinimg.com/736x/52/29/50/522950296c9fcc4e962232f4a14975e8.jpg" alt="Ion Marinescu">
+        <span>Ion Marinescu</span>
+        <small>Consultant Vacanțe</small>
+      </div>
+      <div class="member-text">
+        Conectează clienții cu soluțiile potrivite
+      </div>
+    </div>
+    <!-- MEMBRU 4 -->
+    <div class="member-block right">
+      <div class="member-text">
+        Creează vizualuri care spun povești
+      </div>
+      <div class="member-photo">
+        <img src="https://i.pinimg.com/1200x/6d/35/6e/6d356eb4fd1c9091263b746534881d52.jpg" alt="Laura Dinu">
+        <span>Laura Dinu</span>
+        <small>Designer Grafic</small>
+      </div>
+    </div>
+    <!-- MEMBRU 5 -->
+    <div class="member-block">
+      <div class="member-photo">
+        <img src="https://i.pinimg.com/1200x/70/5a/2c/705a2c53fa0b166937c6847410ccb3d5.jpg" alt="Mihai Ionescu">
+        <span>Mihai Ionescu</span>
+        <small>Marketing Manager</small>
+      </div>
+      <div class="member-text">
+        Strateg creativ, maestru în promovare
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>BellaVia</span>
+    <div class="footer-icons">
+        <a href="https://www.tiktok.com" aria-label="TikTok">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://www.facebook.com" aria-label="Facebook">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="mailto:contact@bellavia.ro" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="tel:+40123456789" aria-label="Telefon">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="https://www.google.com/maps/dir//Strada+Lalelelor+12,+Bucure%C8%99ti+077160/@45.7906509,21.0505189,7.64z/data=!4m8!4m7!1m0!1m5!1m1!1s0x40b1fe92b073d3b3:0xcca9c1fbca55bb5c!2m2!1d26.1419654!2d44.410644?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA3MUgBUAM%3D" aria-label="Locație">
+          <i class="fa-solid fa-map-pin"></i>
+        </a>
+    </div>
+  </div>
+</footer>
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const nav = document.getElementById("nav");
+  hamburger.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
+</script>
+</body>
+</html>
